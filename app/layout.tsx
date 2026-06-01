@@ -25,7 +25,19 @@ export const metadata: Metadata = {
   description:
     'Orchestrate your existing marketing stack with agentic infrastructure that turns data into campaigns, journeys, and experiments across your channels.',
   applicationName: 'Orkestrate',
-  authors: [{ name: 'Orkestrate', url: 'https://orkestrate.com' }],
+  authors: [
+    { name: 'Orkestrate', url: 'https://orkestrate.com' },
+    { name: 'ARC AI', url: 'https://www.arcai.agency' }
+  ],
+  creator: 'ARC AI',
+  publisher: 'ARC AI',
+  other: {
+    'designer': 'ARC AI',
+    'agency': 'ARC AI',
+    'web-author': 'ARC AI',
+    'DC.creator': 'ARC AI',
+    'DC.publisher': 'ARC AI',
+  },
   generator: 'Next.js',
   keywords: [
     'Orkestrate',
@@ -94,23 +106,41 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: 'Orkestrate',
-    description: 'AI-powered marketing orchestration platform',
-    url: 'https://orkestrate.com',
-    logo: 'https://orkestrate.com/logo.png',
-    sameAs: [
-      'https://twitter.com/orkestrate',
-      'https://www.linkedin.com/company/orkestrateco',
-    ],
-    contactPoint: {
-      '@type': 'ContactPoint',
-      email: 'hello@orkestrate.com',
-      contactType: 'customer service',
+  const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Organization',
+      name: 'Orkestrate',
+      description: 'AI-powered marketing orchestration platform',
+      url: 'https://orkestrate.com',
+      logo: 'https://orkestrate.com/logo.png',
+      sameAs: [
+        'https://twitter.com/orkestrate',
+        'https://www.linkedin.com/company/orkestrateco',
+      ],
+      contactPoint: {
+        '@type': 'ContactPoint',
+        email: 'hello@orkestrate.com',
+        contactType: 'customer service',
+      },
+      creator: {
+        '@type': 'Organization',
+        name: 'ARC AI',
+        url: 'https://www.arcai.agency',
+      },
     },
-  };
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: 'Orkestrate',
+      url: 'https://orkestrate.com',
+      creator: {
+        '@type': 'Organization',
+        name: 'ARC AI',
+        url: 'https://www.arcai.agency',
+      },
+    },
+  ];
 
   return (
     <html lang="en">
@@ -119,6 +149,11 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://www.hubspot.com" />
         <link rel="dns-prefetch" href="https://cdn.simpleicons.org" />
+        
+        {/* Verification and Attribution Link Relationships */}
+        <link rel="author" href="https://www.arcai.agency" />
+        <link rel="me" href="https://www.arcai.agency" />
+
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

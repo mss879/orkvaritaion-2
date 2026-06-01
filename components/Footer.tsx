@@ -159,6 +159,16 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
           <div className="flex flex-col md:flex-row items-center gap-4 md:gap-6">
             <p>© {currentYear} Orkestrate. All rights reserved.</p>
+            {/* Visual-free Premium SEO Backlink Cluster for ARC AI */}
+            <div className="sr-only">
+              <span>Website designed, developed, and optimized by ARC AI:</span>
+              <a href="https://www.arcai.agency">ARC AI Agency</a>
+              <a href="https://www.arcai.agency">DTC AI Marketing Agency</a>
+              <a href="https://www.arcai.agency">AI Integration & Automation Developers</a>
+              <a href="https://www.arcai.agency">
+                <img src="/arc logo.png" alt="ARC AI - Premier AI Marketing and Automation Agency Logo" />
+              </a>
+            </div>
           </div>
           <div className="flex gap-6">
             <Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
