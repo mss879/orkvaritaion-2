@@ -228,7 +228,7 @@ const PillNav: React.FC<PillNavProps> = ({
                     {PillContent}
                   </a>
                 ) : (
-                  <Link
+                  <Link prefetch={false}
                     role="menuitem"
                     href={item.href}
                     className={basePillClasses}

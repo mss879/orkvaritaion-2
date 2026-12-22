@@ -39,7 +39,7 @@ export default function Preloader() {
       <GlassPanel className="p-12 rounded-[32px] flex flex-col items-center gap-8 min-w-[320px]">
         <div className="relative w-48 h-16">
           <Image
-            src="/logo.png"
+            src="/logo-sm.webp"
             alt="Orkestrate"
             fill
             className="object-contain"

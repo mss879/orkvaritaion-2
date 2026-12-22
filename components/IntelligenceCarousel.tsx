@@ -294,7 +294,7 @@ export default function IntelligenceCarousel() {
           </ScrollAnimationWrapper>
 
           <ScrollAnimationWrapper className="mt-12 text-center">
-            <Link
+            <Link prefetch={false}
               href="/contact"
               className="relative inline-flex items-center justify-center rounded-2xl text-white font-bold px-8 py-5 text-base sm:text-lg border border-white/60 overflow-hidden group"
               style={{

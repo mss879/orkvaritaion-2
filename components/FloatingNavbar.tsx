@@ -65,9 +65,9 @@ const FloatingNavbar = () => {
         />
         <div className="px-6 py-3 relative z-10">
           <div className="flex h-12 items-center justify-between gap-4">
-            <Link href="/" className="flex items-center gap-2" aria-label="Orkestrate - Home">
+            <Link prefetch={false} href="/" className="flex items-center gap-2" aria-label="Orkestrate - Home">
               <Image 
-                src="/logo.png" 
+                src="/logo-sm.webp" 
                 alt="Orkestrate" 
                 width={120} 
                 height={34} 
@@ -77,20 +77,20 @@ const FloatingNavbar = () => {
             </Link>
 
             <div className="hidden md:flex items-center gap-8 text-base font-medium text-foreground/80">
-              <Link href="/" className="hover:text-foreground transition-colors">
+              <Link prefetch={false} href="/" className="hover:text-foreground transition-colors">
                 Home
               </Link>
-              <Link href="/contact" className="hover:text-foreground transition-colors">
+              <Link prefetch={false} href="/contact" className="hover:text-foreground transition-colors">
                 Contact
               </Link>
             </div>
 
             <div className="hidden md:flex items-center gap-2">
               <Button asChild variant="ghost" className="h-9 text-base font-medium hover:bg-black/5">
-                <Link href="#login">Log in</Link>
+                <Link prefetch={false} href="#login">Log in</Link>
               </Button>
               <Button asChild className="h-9 rounded-full px-5 text-base">
-                <Link
+                <Link prefetch={false}
                   href="https://calendar.app.google/bHLMbUhsobXQb8v2A"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -119,12 +119,12 @@ const FloatingNavbar = () => {
                   <div className="mt-6 flex flex-col gap-2">
                     <SheetClose asChild>
                       <Button asChild variant="ghost" className="justify-start">
-                        <Link href="/">Home</Link>
+                        <Link prefetch={false} href="/">Home</Link>
                       </Button>
                     </SheetClose>
                     <SheetClose asChild>
                       <Button asChild variant="ghost" className="justify-start">
-                        <Link href="/contact">Contact</Link>
+                        <Link prefetch={false} href="/contact">Contact</Link>
                       </Button>
                     </SheetClose>
 
@@ -132,7 +132,7 @@ const FloatingNavbar = () => {
 
                     <SheetClose asChild>
                       <Button asChild variant="ghost" className="justify-start">
-                        <Link href="#login">Log in</Link>
+                        <Link prefetch={false} href="#login">Log in</Link>
                       </Button>
                     </SheetClose>
                     <Button asChild className="rounded-full">

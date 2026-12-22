@@ -3,27 +3,10 @@ const nextConfig = {
   eslint: {
     ignoreDuringBuilds: true,
   },
+  // Plain files only: no server runs for a page view, which keeps hosting usage to a minimum.
+  output: 'export',
   images: {
-    formats: ['image/avif', 'image/webp'],
-    deviceSizes: [640, 750, 828, 1080, 1200, 1920],
-    imageSizes: [16, 32, 48, 64, 96, 128, 256],
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'framerusercontent.com',
-        pathname: '/images/**',
-      },
-      {
-        protocol: 'https',
-        hostname: 'www.hubspot.com',
-        pathname: '/**',
-      },
-      {
-        protocol: 'https',
-        hostname: 'cdn.simpleicons.org',
-        pathname: '/**',
-      },
-    ],
+    unoptimized: true,
   },
   compress: true,
   poweredByHeader: false,

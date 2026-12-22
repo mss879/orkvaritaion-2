@@ -42,7 +42,7 @@ const Footer = () => {
             AI journey with us?
           </h2>
           <div className="flex flex-wrap gap-4">
-            <Link 
+            <Link prefetch={false} 
               href="https://calendar.app.google/bHLMbUhsobXQb8v2A" 
               target="_blank"
               rel="noopener noreferrer"
@@ -50,7 +50,7 @@ const Footer = () => {
             >
               Get Started
             </Link>
-            <Link 
+            <Link prefetch={false} 
               href="https://calendar.app.google/bHLMbUhsobXQb8v2A" 
               target="_blank"
               rel="noopener noreferrer"
@@ -68,9 +68,9 @@ const Footer = () => {
           {/* Left: Brand & Socials */}
           <div className="md:col-span-5 space-y-8">
             <div>
-              <Link href="/" className="inline-block mb-4">
+              <Link prefetch={false} href="/" className="inline-block mb-4">
                 <Image 
-                  src="/logo.png" 
+                  src="/logo-sm.webp" 
                   alt="Orkestrate" 
                   width={160} 
                   height={45} 
@@ -84,7 +84,7 @@ const Footer = () => {
             
             <div className="flex gap-4">
               {socialLinks.map((social) => (
-                <Link
+                <Link prefetch={false}
                   key={social.label}
                   href={social.href}
                   target="_blank"
@@ -106,7 +106,7 @@ const Footer = () => {
               <ul className="space-y-3">
                 {navLinks.map((link) => (
                   <li key={link.href}>
-                    <Link 
+                    <Link prefetch={false} 
                       href={link.href} 
                       className="text-gray-400 hover:text-white transition-colors text-sm"
                     >
@@ -116,7 +116,7 @@ const Footer = () => {
                 ))}
                 {/* Additional links to match design density if needed */}
                 <li>
-                  <Link
+                  <Link prefetch={false}
                     href="https://calendar.app.google/bHLMbUhsobXQb8v2A"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -141,7 +141,7 @@ const Footer = () => {
                   </a>
                 </li>
                 <li>
-                  <Link
+                  <Link prefetch={false}
                     href="mailto:hello@orkestrate.com"
                     className="text-gray-400 hover:text-white transition-colors text-sm flex items-center gap-2"
                   >
@@ -166,12 +166,12 @@ const Footer = () => {
               <a href="https://www.arcai.agency">DTC AI Marketing Agency</a>
               <a href="https://www.arcai.agency">AI Integration & Automation Developers</a>
               <a href="https://www.arcai.agency">
-                <img src="/arc logo.png" alt="ARC AI - Premier AI Marketing and Automation Agency Logo" />
+                <img loading="lazy" src="/arc-logo-sm.webp" alt="ARC AI - Premier AI Marketing and Automation Agency Logo" />
               </a>
             </div>
           </div>
           <div className="flex gap-6">
-            <Link href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
+            <Link prefetch={false} href="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
           </div>
         </div>
       </div>

@@ -1,6 +1,33 @@
 [build]
 command = "npx next build"
-publish = ".next"
+publish = "out"
 
-[[plugins]]
-package = "@netlify/plugin-nextjs"
+[build.environment]
+# The site is exported as plain files, so the Next.js server runtime is not needed.
+NETLIFY_NEXT_PLUGIN_SKIP = "true"
+
+# Media: returning visitors use their own copy for 30 days. Give a file a new name when it changes.
+[[headers]]
+for = "/*.mp4"
+[headers.values]
+Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+for = "/*.webp"
+[headers.values]
+Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+for = "/*.png"
+[headers.values]
+Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+for = "/*.svg"
+[headers.values]
+Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+for = "/_next/static/*"
+[headers.values]
+Cache-Control = "public, max-age=31536000, immutable"

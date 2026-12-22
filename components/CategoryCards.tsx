@@ -20,7 +20,7 @@ const categories: Category[] = [
     id: 1,
     title: 'Fashion & apparel',
     description: 'Spots fit, size and seasonality patterns so you send the right looks to the right closets.',
-    image: '/fashion.png',
+    image: '/fashion-sm.webp',
     insight: 'Your denim VIPs respond best to SMS drops on weekends.',
     number: '01'
   },
@@ -28,7 +28,7 @@ const categories: Category[] = [
     id: 2,
     title: 'Beauty & skincare',
     description: 'Understands replenishment cycles and routines, not just one-off orders.',
-    image: '/skincare.png',
+    image: '/skincare-sm.webp',
     insight: 'These 1,104 customers are due for a refill within 7 days.',
     number: '02'
   },
@@ -36,7 +36,7 @@ const categories: Category[] = [
     id: 3,
     title: 'Home & lifestyle',
     description: 'Reads browsing depth and consideration windows for higher ticket items.',
-    image: '/home.png',
+    image: '/home-sm.webp',
     insight: 'Visitors who viewed sofas 3+ times are 4x more likely to convert.',
     number: '03'
   }

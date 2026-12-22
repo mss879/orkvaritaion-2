@@ -1,6 +1,5 @@
 import React from 'react';
 import dynamic from 'next/dynamic';
-import Image from 'next/image';
 import { CheckCircle2, Plug, Layers, MessageSquare, TrendingUp } from 'lucide-react';
 import ScrollAnimationWrapper from './ScrollAnimationWrapper';
 
@@ -34,9 +33,7 @@ const steps = [
       "Plug in Shopify plus your existing tools like Klaviyo, Attentive or Braze",
       "Orkestrate ingests orders, browsing, campaigns and basic catalog data so it can see what you are already doing and where revenue is leaking"
     ],
-    icon: Plug,
-    imageSrc: '/work%20iamge%201.png',
-    imageAlt: 'Connect your store and campaigns'
+    icon: Plug
   },
   {
     title: "Choose your category profile",
@@ -45,9 +42,7 @@ const steps = [
       "Pick the category that matches your brand, for example beauty, fashion, home or food",
       "Category models bring instant pattern recognition for your niche so you are not waiting months for the system to learn from scratch"
     ],
-    icon: Layers,
-    imageSrc: '/work%20iamge%202.png',
-    imageAlt: 'Choose your category profile'
+    icon: Layers
   },
   {
     title: "Start chatting with your Orkestrator",
@@ -56,9 +51,7 @@ const steps = [
       "Describe your goals in simple language. e.g. \"Recover more lapsing VIPs\" or \"Launch a new product to high intent browsers\"",
       "Orkestrate turns that into cohorts, journeys and experiments across your channels"
     ],
-    icon: MessageSquare,
-    imageSrc: '/work%20iamge%203.png',
-    imageAlt: 'Start chatting with your Orkestrator'
+    icon: MessageSquare
   },
   {
     title: "Approve plays and launch",
@@ -67,9 +60,7 @@ const steps = [
       "Review the proposed plays in plain English. Tweak guardrails, budget and tone where needed",
       "Approve and Orkestrate's agents create and schedule the actual campaigns in your connected tools"
     ],
-    icon: CheckCircle2,
-    imageSrc: '/work%20iamge%204.png',
-    imageAlt: 'Approve plays and launch'
+    icon: CheckCircle2
   },
   {
     title: "Learn, optimize and scale",
@@ -78,9 +69,7 @@ const steps = [
       "Agents constantly adapts your campaign to hit the target outcome, finds leaks, risks and opportunities, pushing what works and stalling what doesn't",
       "When opportunities surface simply click launch to capture or ask for more info"
     ],
-    icon: TrendingUp,
-    imageSrc: '/work%20iamge%205.png',
-    imageAlt: 'Learn, optimize and scale'
+    icon: TrendingUp
   }
 ];
 
@@ -145,19 +134,7 @@ export default function HowItWorks() {
               >
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-white/15 via-transparent to-transparent" />
 
-                {step.Animation ? (
-                  <step.Animation />
-                ) : (
-                  <Image
-                    src={step.imageSrc}
-                    alt={step.imageAlt}
-                    width={1400}
-                    height={1100}
-                    className="h-auto w-full object-cover"
-                    sizes="(min-width: 1024px) 55vw, (min-width: 768px) 50vw, 100vw"
-                    priority={index === 0}
-                  />
-                )}
+                <step.Animation />
               </div>
             </div>
           </div>
